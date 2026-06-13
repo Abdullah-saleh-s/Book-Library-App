@@ -93,60 +93,32 @@ Kitabi is a comprehensive book management and e-commerce application that allows
 ## Screenshots
 
 ### 1. Home Screen (Dark Theme)
-Shows personalized greeting, continue reading card with progress bar, and top-rated/free books sections with carousel navigation.
+<img width="540" height="1230" alt="screenshot Image 2026-06-12 at 7 24 12 PM (2)" src="https://github.com/user-attachments/assets/43424bb1-373c-4907-8855-962c7f098918" />
 
 ### 2. Browse & Categories (Light Theme)
 Grid view of books with cover images, titles, authors, and ratings. Shows various book categories and collections.
+<img width="540" height="1230" alt="screenshot Image 2026-06-12 at 7 24 13 PM" src="https://github.com/user-attachments/assets/1142a548-67d3-4539-afff-f389a91ed262" />
 
 ### 3. Book Details Page
 Comprehensive book information including cover image, title, author, category, ratings (4.9 with 1100 reviews), price ($39.99), and purchase/preview options.
+<img width="540" height="1230" alt="screenshot Image 2026-06-12 at 7 24 14 PM" src="https://github.com/user-attachments/assets/9d3da41d-5fa2-4c5f-9a80-346d0fb38561" />
 
 ### 4. Book Details with Purchase Card
 Close-up view of book card showing pricing options and "Buy for 39.99$" button.
+<img width="540" height="1230" alt="screenshot Image 2026-06-12 at 7 24 13 PM (2)" src="https://github.com/user-attachments/assets/88ea2460-8288-4dc1-ab6d-0025319c9131" />
 
 ### 5. Login Screen
 Beautiful dark theme login interface with email and password fields, password recovery link, and sign-up option.
+<img width="540" height="1230" alt="screenshot Image 2026-06-12 at 7 24 11 PM" src="https://github.com/user-attachments/assets/0b0a5a8a-5377-44d1-aba3-2ebd5261cfc2" />
 
 ### 6. Registration Screen - Part 1
 User registration form with full name and email fields for new account creation.
-
-### 7. Registration Screen - Part 2
-Complete registration form with password confirmation field and create account button.
+<img width="540" height="1230" alt="screenshot Image 2026-06-12 at 7 24 12 PM (1)" src="https://github.com/user-attachments/assets/24e5a95e-d71e-4c92-a66f-57ca4beaf9f3" />
 
 ### 8. Navigation Drawer
 Side menu showing user profile, all navigation options, settings, dark mode toggle, and logout button.
+<img width="540" height="1230" alt="screenshot Image 2026-06-12 at 7 24 12 PM" src="https://github.com/user-attachments/assets/d8169d33-7f94-4948-b890-61d43c355775" />
 
-## Project Architecture
-
-This project follows **Clean Architecture** with three main layers:
-
-```
-lib/
-├── presentation/
-│   ├── pages/
-│   │   ├── home/
-│   │   ├── book_details/
-│   │   ├── auth/
-│   │   │   ├── login/
-│   │   │   └── register/
-│   │   ├── library/
-│   │   ├── reader/
-│   │   └── profile/
-│   ├── widgets/
-│   ├── state_management/
-│   └── theme/
-├── domain/
-│   ├── entities/
-│   │   ├── book.dart
-│   │   ├── user.dart
-│   │   └── review.dart
-│   ├── repositories/
-│   └── usecases/
-└── data/
-    ├── datasources/
-    ├── models/
-    └── repositories/
-```
 
 ## Technologies Used
 
@@ -206,75 +178,6 @@ flutter gen-l10n
 flutter run
 ```
 
-### Configuration
-
-1. **Firebase Setup** (if using Firebase):
-   - Create a Firebase project
-   - Add Android and iOS apps to your project
-   - Download `google-services.json` (Android) and `GoogleService-Info.plist` (iOS)
-   - Place them in respective directories
-
-2. **Localization Setup**:
-   - Configure supported languages in `pubspec.yaml`
-   - Place translation files in `lib/l10n/` directory
-
-3. **API Configuration**:
-   - Set API endpoints in environment configuration
-   - Configure payment gateway credentials
-
-## Dependencies
-
-Key packages used in this project:
-
-```yaml
-dependencies:
-  flutter:
-    sdk: flutter
-  provider: ^6.0.0
-  firebase_core: ^2.0.0
-  cloud_firestore: ^4.0.0
-  firebase_auth: ^4.0.0
-  get_it: ^7.0.0
-  intl: ^0.18.0
-  flutter_localizations:
-    sdk: flutter
-```
-
-## Features Roadmap
-
-- [x] User authentication (Login/Register)
-- [x] Browse books by categories
-- [x] Book details page with pricing
-- [x] Bilingual support (Arabic/English)
-- [x] Dark mode
-- [ ] Book purchasing system
-- [ ] Reading progress tracking
-- [ ] Wishlist functionality
-- [ ] Book recommendations based on reading history
-- [ ] Social sharing of reading progress
-- [ ] Offline reading support
-- [ ] Bookmark and highlight functionality
-- [ ] Reading statistics and insights
-- [ ] Rating and review system
-- [ ] User book collections
-
-## Project Structure Details
-
-### Presentation Layer
-- `pages/`: Complete screens (home, book details, auth, etc.)
-- `widgets/`: Reusable UI components (book card, buttons, etc.)
-- `state_management/`: Provider models and state classes
-- `theme/`: Theme configuration and styling
-
-### Domain Layer
-- `entities/`: Business logic models
-- `repositories/`: Abstract repository interfaces
-- `usecases/`: Business logic implementation
-
-### Data Layer
-- `datasources/`: Remote (API) and local (SQLite/Firestore) data sources
-- `models/`: Data transfer objects
-- `repositories/`: Repository implementations
 
 ## Contributing
 
@@ -310,29 +213,17 @@ flutter test integration_test
 flutter build apk --release
 ```
 
-### Build iOS
-```bash
-flutter build ios --release
-```
 
-### Build Web
-```bash
-flutter build web --release
-```
 
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Author
+## Developers
 
 **Abdullah Saleh**
+**Bashar Galal**
+**Aymen Adnan**
+**Khaled Saeed**
+**Hamza Abdulmotaleb**
+
 - GitHub: [@Abdullah-saleh-s](https://github.com/Abdullah-saleh-s)
-- Email: [Your Email]
-
-## Support
-
-For support, email or open an issue on the GitHub repository.
 
 ---
 
