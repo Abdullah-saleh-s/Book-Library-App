@@ -217,11 +217,11 @@ flutter build apk --release
 
 ## Developers
 
-**Abdullah Saleh**
-**Bashar Galal**
-**Aymen Adnan**
-**Khaled Saeed**
-**Hamza Abdulmotaleb**
+### **Abdullah Saleh**
+### **Bashar Galal**
+### **Aymen Adnan**
+### **Khaled Saeed**
+### **Hamza Abdulmotaleb**
 
 - GitHub: [@Abdullah-saleh-s](https://github.com/Abdullah-saleh-s)
 
